@@ -1,0 +1,3 @@
+# Welcome to the Forceea wiki!
+
+This is the space for news, examples, tips and ideas. Stay tuned...
