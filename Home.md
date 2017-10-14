@@ -4,7 +4,7 @@ The new version 1.1 is under development! The main class (FObject) has reached 3
 
 There will be random male and female **first and last names**, using the `random type(firstname)` or `random type(lastname)`.
 
-Of course we'll have **addresses **with street, postal code, city, state and country - having a specific language and multiple locality settings.
+Of course we'll have **addresses** with street, postal code, city, state and country - having a specific language and multiple locality settings.
 
 For example:
 
