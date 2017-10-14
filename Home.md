@@ -10,11 +10,11 @@ Of course we'll have **addresses** with street, postal code, city, state and cou
 
 For example, for streets we'll have the SDDL commands:
 
-`random type(street) group(mailing) numberposition(start)`
+`random type(street) group(mailing)`
 
 or
 
-`random type(street) group(mailing) numberposition(end)`
+`random type(street) group(mailing)`
 
 and for the other fields:
 
