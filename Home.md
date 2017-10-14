@@ -22,7 +22,9 @@ and for the other fields:
 
 `random type(city) group(mailing)`
 
-`random type(state) group(mailing)`
+`random type(state) group(mailing)` and
+
+`random type(country) group(mailing)`
 
 The `group ` parameter will group related fields together.
 
