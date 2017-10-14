@@ -20,7 +20,7 @@ The `address ` parameter will group related fields together.
 
 Hopefully this release will have **dependent picklists**. The code belongs to Nethaneel Edwards (he works at Google) and if I manage to make it work with Forceea, it'll be a really great feature.
 
-You can see the new features in the **Projects **section.
+You can see the new features in the **Projects** section.
 
 Any comment is welcome!
 
