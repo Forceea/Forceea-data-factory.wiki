@@ -6,23 +6,17 @@ There will be random male and female **first and last names**, using the SDDL co
 
 `random type(firstname) group(a)` or `random type(lastname) group(a)`.
 
-Of course we'll have **addresses** with street, postal code, city, state and country real sample data, having a specific language and multiple locality settings.
+Of course we'll have **addresses** with street, postal code, city, state and country real sample data, having specific language and locality settings.
 
 For example, for streets we'll have the SDDL commands:
 
 `random type(street) group(mailing)`
 
-or
-
-`random type(street) group(mailing)`
-
-and for the other fields:
-
 `random type(postalcode) group(mailing)`
 
 `random type(city) group(mailing)`
 
-`random type(state) group(mailing)` and
+`random type(state) group(mailing)`
 
 `random type(country) group(mailing)`
 
