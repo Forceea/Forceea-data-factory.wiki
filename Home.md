@@ -1,6 +1,6 @@
 # Welcome to the Forceea wiki!
 
-The new version 1.1 is under development! The main class (FObject) has reached 3462 lines and is growing.. Many interested things will be present in this version.
+The new version 1.1 is under development, with many interesting new features.
 
 There will be random male and female **first and last names**, using the SDDL commands
 
