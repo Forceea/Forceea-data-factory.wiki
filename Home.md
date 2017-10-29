@@ -20,9 +20,13 @@ For example, for streets we'll have the SDDL commands:
 
 `random type(country) group(mailing)`
 
-The `group ` parameter will group related fields together.
+The `group` parameter will group related fields together.
 
-Hopefully this release will have **dependent picklists**. The code belongs to Nethaneel Edwards (he works at Google) and if I manage to make it work with Forceea, it'll be a really great feature.
+New scripts will generate random date and datetime values with more flexibility. These SDDL scripts are:
+`random type(date) from(DATE) to(DATE)`
+`random type(datetime) from(DATE) to(DATE)`
+
+which will replace the old `random from(DATETIME) to(DATETIME)` script.
 
 You can see the new features in the **Projects** section.
 
